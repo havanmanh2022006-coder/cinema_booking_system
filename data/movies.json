@@ -1,0 +1,38 @@
+[
+  {
+    "maPhim": "M01",
+    "tenPhim": "Bóng Đêm Trên Đỉnh Đồi",
+    "theLoai": "Kinh dị",
+    "thoiLuong": 120,
+    "daoDien": "Nguyễn Minh Quân",
+    "doTuoiGioiHan": "T18",
+    "trangThai": "DangChieu"
+  },
+  {
+    "maPhim": "M02",
+    "tenPhim": "Hành Trình Qua Xứ Mây",
+    "theLoai": "Hoạt hình",
+    "thoiLuong": 105,
+    "daoDien": "Trần Bảo An",
+    "doTuoiGioiHan": "P",
+    "trangThai": "DangChieu"
+  },
+  {
+    "maPhim": "M03",
+    "tenPhim": "Tín Hiệu Cuối Cùng",
+    "theLoai": "Khoa học viễn tưởng",
+    "thoiLuong": 130,
+    "daoDien": "Lê Hoàng Nam",
+    "doTuoiGioiHan": "T16",
+    "trangThai": "DangChieu"
+  },
+  {
+    "maPhim": "M04",
+    "tenPhim": "Chuyến Tàu Mùa Đông",
+    "theLoai": "Tình cảm",
+    "thoiLuong": 95,
+    "daoDien": "Phạm Thu Hà",
+    "doTuoiGioiHan": "T13",
+    "trangThai": "SapChieu"
+  }
+]

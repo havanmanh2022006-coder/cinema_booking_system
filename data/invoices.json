@@ -1,0 +1,64 @@
+[
+  {
+    "maHoaDon": "HD01",
+    "maKhachHang": "KH01",
+    "maNhanVien": null,
+    "danhSachMaVe": [
+      "V01",
+      "V02"
+    ],
+    "ngayTao": "2026-12-24T09:20:00",
+    "tongTien": 162000,
+    "kenhBan": "Online",
+    "trangThaiThanhToan": "DaThanhToan"
+  },
+  {
+    "maHoaDon": "HD02",
+    "maKhachHang": "KH02",
+    "maNhanVien": "NV01",
+    "danhSachMaVe": [
+      "V03"
+    ],
+    "ngayTao": "2026-12-24T09:30:00",
+    "tongTien": 102000,
+    "kenhBan": "Offline",
+    "trangThaiThanhToan": "DaThanhToan"
+  },
+  {
+    "maHoaDon": "HD03",
+    "maKhachHang": null,
+    "maNhanVien": "NV01",
+    "danhSachMaVe": [
+      "V04"
+    ],
+    "ngayTao": "2026-12-24T09:40:00",
+    "tongTien": 115000,
+    "kenhBan": "Offline",
+    "trangThaiThanhToan": "DaThanhToan"
+  },
+  {
+    "maHoaDon": "HD04",
+    "maKhachHang": "KH03",
+    "maNhanVien": null,
+    "danhSachMaVe": [
+      "V05"
+    ],
+    "ngayTao": "2026-12-23T20:15:00",
+    "tongTien": 118750,
+    "kenhBan": "Online",
+    "trangThaiThanhToan": "DaHoanTien"
+  },
+  {
+    "maHoaDon": "HD05",
+    "maKhachHang": "KH04",
+    "maNhanVien": null,
+    "danhSachMaVe": [
+      "V06",
+      "V07"
+    ],
+    "ngayTao": "2026-12-25T09:28:01",
+    "tongTien": 218500,
+    "kenhBan": "Online",
+    "trangThaiThanhToan": "DaThanhToan"
+  }
+]

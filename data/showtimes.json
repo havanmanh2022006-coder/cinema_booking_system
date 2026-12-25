@@ -1,0 +1,194 @@
+[
+  {
+    "maSuat": "SC01",
+    "maPhim": "M01",
+    "maPhong": "P01",
+    "thoiGianBatDau": "2027-12-24T10:15:00",
+    "thoiGianKetThuc": "2027-12-24T12:15:00",
+    "giaVeCoBan": 70000,
+    "danhSachGheSuatChieu": [
+      {
+        "maGhe": "P01-A1",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-A2",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-A3",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-A4",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-B1",
+        "trangThai": "DaBan"
+      },
+      {
+        "maGhe": "P01-B2",
+        "trangThai": "DaBan"
+      },
+      {
+        "maGhe": "P01-B3",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-B4",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-C1",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-C2",
+        "trangThai": "Trong"
+      }
+    ]
+  },
+  {
+    "maSuat": "SC02",
+    "maPhim": "M02",
+    "maPhong": "P01",
+    "thoiGianBatDau": "2027-12-24T12:30:00",
+    "thoiGianKetThuc": "2027-12-24T14:15:00",
+    "giaVeCoBan": 70000,
+    "danhSachGheSuatChieu": [
+      {
+        "maGhe": "P01-A1",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-A2",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-A3",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-A4",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-B1",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-B2",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-B3",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-B4",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P01-C1",
+        "trangThai": "DaBan"
+      },
+      {
+        "maGhe": "P01-C2",
+        "trangThai": "Trong"
+      }
+    ]
+  },
+  {
+    "maSuat": "SC03",
+    "maPhim": "M03",
+    "maPhong": "P02",
+    "thoiGianBatDau": "2027-12-24T18:00:00",
+    "thoiGianKetThuc": "2027-12-24T20:10:00",
+    "giaVeCoBan": 85000,
+    "danhSachGheSuatChieu": [
+      {
+        "maGhe": "P02-A1",
+        "trangThai": "DaBan"
+      },
+      {
+        "maGhe": "P02-A2",
+        "trangThai": "DaBan"
+      },
+      {
+        "maGhe": "P02-A3",
+        "trangThai": "DaBan"
+      },
+      {
+        "maGhe": "P02-A4",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P02-B1",
+        "trangThai": "GiuCho"
+      },
+      {
+        "maGhe": "P02-B2",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P02-C1",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P02-C2",
+        "trangThai": "Trong"
+      }
+    ]
+  },
+  {
+    "maSuat": "SC04",
+    "maPhim": "M01",
+    "maPhong": "P03",
+    "thoiGianBatDau": "2027-12-24T19:30:00",
+    "thoiGianKetThuc": "2027-12-24T21:30:00",
+    "giaVeCoBan": 95000,
+    "danhSachGheSuatChieu": [
+      {
+        "maGhe": "P03-A1",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P03-A2",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P03-A3",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P03-A4",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P03-B1",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P03-B2",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P03-B3",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P03-B4",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P03-C1",
+        "trangThai": "Trong"
+      },
+      {
+        "maGhe": "P03-C2",
+        "trangThai": "Trong"
+      }
+    ]
+  }
+]

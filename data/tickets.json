@@ -1,0 +1,65 @@
+[
+  {
+    "maVe": "V01",
+    "maQR": "QR-SC01-P01B1",
+    "maSuat": "SC01",
+    "maGhe": "P01-B1",
+    "giaVeThucTe": 81000,
+    "trangThai": "DaDat",
+    "thoiGianCheckIn": null
+  },
+  {
+    "maVe": "V02",
+    "maQR": "QR-SC01-P01B2",
+    "maSuat": "SC01",
+    "maGhe": "P01-B2",
+    "giaVeThucTe": 81000,
+    "trangThai": "DaCheckIn",
+    "thoiGianCheckIn": "2026-12-24T09:52:00"
+  },
+  {
+    "maVe": "V03",
+    "maQR": "QR-SC02-P01C1",
+    "maSuat": "SC02",
+    "maGhe": "P01-C1",
+    "giaVeThucTe": 102000,
+    "trangThai": "DaDat",
+    "thoiGianCheckIn": null
+  },
+  {
+    "maVe": "V04",
+    "maQR": "QR-SC03-P02A1",
+    "maSuat": "SC03",
+    "maGhe": "P02-A1",
+    "giaVeThucTe": 115000,
+    "trangThai": "DaDat",
+    "thoiGianCheckIn": null
+  },
+  {
+    "maVe": "V05",
+    "maQR": "QR-SC04-P03A1",
+    "maSuat": "SC04",
+    "maGhe": "P03-A1",
+    "giaVeThucTe": 118750,
+    "trangThai": "DaHuy",
+    "thoiGianCheckIn": null
+  },
+  {
+    "maVe": "V06",
+    "maQR": "QR-SC03-P02A2",
+    "maSuat": "SC03",
+    "maGhe": "P02-A2",
+    "giaVeThucTe": 109250,
+    "trangThai": "DaDat",
+    "thoiGianCheckIn": null
+  },
+  {
+    "maVe": "V07",
+    "maQR": "QR-SC03-P02A3",
+    "maSuat": "SC03",
+    "maGhe": "P02-A3",
+    "giaVeThucTe": 109250,
+    "trangThai": "DaDat",
+    "thoiGianCheckIn": null
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "maPhong": "P01",
+    "tenPhong": "Phòng 1",
+    "loaiPhong": "2D",
+    "sucChua": 10,
+    "danhSachGhe": [
+      {
+        "maGhe": "P01-A1",
+        "hangGhe": "A",
+        "soGhe": 1,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P01-A2",
+        "hangGhe": "A",
+        "soGhe": 2,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P01-A3",
+        "hangGhe": "A",
+        "soGhe": 3,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P01-A4",
+        "hangGhe": "A",
+        "soGhe": 4,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P01-B1",
+        "hangGhe": "B",
+        "soGhe": 1,
+        "loaiGhe": "VIP"
+      },
+      {
+        "maGhe": "P01-B2",
+        "hangGhe": "B",
+        "soGhe": 2,
+        "loaiGhe": "VIP"
+      },
+      {
+        "maGhe": "P01-B3",
+        "hangGhe": "B",
+        "soGhe": 3,
+        "loaiGhe": "VIP"
+      },
+      {
+        "maGhe": "P01-B4",
+        "hangGhe": "B",
+        "soGhe": 4,
+        "loaiGhe": "VIP"
+      },
+      {
+        "maGhe": "P01-C1",
+        "hangGhe": "C",
+        "soGhe": 1,
+        "loaiGhe": "Couple"
+      },
+      {
+        "maGhe": "P01-C2",
+        "hangGhe": "C",
+        "soGhe": 2,
+        "loaiGhe": "Couple"
+      }
+    ]
+  },
+  {
+    "maPhong": "P02",
+    "tenPhong": "Phòng 2",
+    "loaiPhong": "3D",
+    "sucChua": 8,
+    "danhSachGhe": [
+      {
+        "maGhe": "P02-A1",
+        "hangGhe": "A",
+        "soGhe": 1,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P02-A2",
+        "hangGhe": "A",
+        "soGhe": 2,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P02-A3",
+        "hangGhe": "A",
+        "soGhe": 3,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P02-A4",
+        "hangGhe": "A",
+        "soGhe": 4,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P02-B1",
+        "hangGhe": "B",
+        "soGhe": 1,
+        "loaiGhe": "VIP"
+      },
+      {
+        "maGhe": "P02-B2",
+        "hangGhe": "B",
+        "soGhe": 2,
+        "loaiGhe": "VIP"
+      },
+      {
+        "maGhe": "P02-C1",
+        "hangGhe": "C",
+        "soGhe": 1,
+        "loaiGhe": "Couple"
+      },
+      {
+        "maGhe": "P02-C2",
+        "hangGhe": "C",
+        "soGhe": 2,
+        "loaiGhe": "Couple"
+      }
+    ]
+  },
+  {
+    "maPhong": "P03",
+    "tenPhong": "Phòng 3",
+    "loaiPhong": "IMAX",
+    "sucChua": 10,
+    "danhSachGhe": [
+      {
+        "maGhe": "P03-A1",
+        "hangGhe": "A",
+        "soGhe": 1,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P03-A2",
+        "hangGhe": "A",
+        "soGhe": 2,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P03-A3",
+        "hangGhe": "A",
+        "soGhe": 3,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P03-A4",
+        "hangGhe": "A",
+        "soGhe": 4,
+        "loaiGhe": "Thuong"
+      },
+      {
+        "maGhe": "P03-B1",
+        "hangGhe": "B",
+        "soGhe": 1,
+        "loaiGhe": "VIP"
+      },
+      {
+        "maGhe": "P03-B2",
+        "hangGhe": "B",
+        "soGhe": 2,
+        "loaiGhe": "VIP"
+      },
+      {
+        "maGhe": "P03-B3",
+        "hangGhe": "B",
+        "soGhe": 3,
+        "loaiGhe": "VIP"
+      },
+      {
+        "maGhe": "P03-B4",
+        "hangGhe": "B",
+        "soGhe": 4,
+        "loaiGhe": "VIP"
+      },
+      {
+        "maGhe": "P03-C1",
+        "hangGhe": "C",
+        "soGhe": 1,
+        "loaiGhe": "Couple"
+      },
+      {
+        "maGhe": "P03-C2",
+        "hangGhe": "C",
+        "soGhe": 2,
+        "loaiGhe": "Couple"
+      }
+    ]
+  }
+]

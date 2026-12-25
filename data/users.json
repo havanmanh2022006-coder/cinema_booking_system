@@ -1,0 +1,72 @@
+[
+  {
+    "loaiNguoiDung": "KhachHang",
+    "maND": "KH01",
+    "hoTen": "Trần Minh Anh",
+    "soDienThoai": "0901234561",
+    "email": "minhanh@gmail.com",
+    "matKhau": "123456",
+    "diemTichLuy": 350,
+    "hangThanhVien": "Vang"
+  },
+  {
+    "loaiNguoiDung": "KhachHang",
+    "maND": "KH02",
+    "hoTen": "Nguyễn Đức Huy",
+    "soDienThoai": "0901234562",
+    "email": "duchuy@gmail.com",
+    "matKhau": "123456",
+    "diemTichLuy": 1200,
+    "hangThanhVien": "KimCuong"
+  },
+  {
+    "loaiNguoiDung": "KhachHang",
+    "maND": "KH03",
+    "hoTen": "Phạm Thảo Vy",
+    "soDienThoai": "0901234563",
+    "email": "thaovy@gmail.com",
+    "matKhau": "123456",
+    "diemTichLuy": 80,
+    "hangThanhVien": "Bac"
+  },
+  {
+    "loaiNguoiDung": "NhanVien",
+    "maND": "NV01",
+    "hoTen": "Lê Quốc Bảo",
+    "soDienThoai": "0911234561",
+    "email": "banve@cinema.vn",
+    "matKhau": "staff123",
+    "chucVu": "BanVe",
+    "caLamViec": "Ca sáng (08:00 - 16:00)"
+  },
+  {
+    "loaiNguoiDung": "NhanVien",
+    "maND": "NV02",
+    "hoTen": "Đỗ Hải Yến",
+    "soDienThoai": "0911234562",
+    "email": "soatve@cinema.vn",
+    "matKhau": "staff123",
+    "chucVu": "SoatVe",
+    "caLamViec": "Ca sáng (08:00 - 16:00)"
+  },
+  {
+    "loaiNguoiDung": "NhanVien",
+    "maND": "NV03",
+    "hoTen": "Vũ Trọng Nghĩa",
+    "soDienThoai": "0911234563",
+    "email": "admin@cinema.vn",
+    "matKhau": "admin123",
+    "chucVu": "QuanLy",
+    "caLamViec": "Hành chính (08:00 - 17:00)"
+  },
+  {
+    "loaiNguoiDung": "KhachHang",
+    "maND": "KH04",
+    "hoTen": "Hà Văn Mạnh",
+    "soDienThoai": "0868854398",
+    "email": "Havanmanh2022006@gmail.com",
+    "matKhau": "123456",
+    "diemTichLuy": 218,
+    "hangThanhVien": "Bac"
+  }
+]
