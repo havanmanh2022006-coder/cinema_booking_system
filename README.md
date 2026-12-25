@@ -35,7 +35,7 @@ Hoặc
     python tests/test_cinema_system.py
 ```
 
-*(Các test chạy trên bản sao tạm trong bộ nhớ tạm nên không làm hỏng dữ liệu mẫu trong `data/`.)*
+
 
 ## 4. Tài khoản đăng nhập mẫu
 
