@@ -3,9 +3,9 @@
 
 ### Cách 1: Chạy trực tiếp bằng tệp thực thi `.exe` 
 
-1. **Tải về và đặt vào một thư mục riêng:** Tạo một thư mục trống bất kỳ (ví dụ `D:\CinemaBooking\`) và đặt tệp `CinemaBookingSystem.exe` vào đó. *(Không nên đặt trực tiếp trong `C:\Program Files\` để tránh lỗi thiếu quyền ghi dữ liệu.)*
+1. **Tải về và đặt vào một thư mục riêng:** Tạo một thư mục trống bất kỳ (ví dụ `D:\CinemaBooking\`) và đặt tệp `cinema_booking_system.exe` vào đó. *(Không nên đặt trực tiếp trong `C:\Program Files\` để tránh lỗi thiếu quyền ghi dữ liệu.)*
 2. **Khởi chạy chương trình:**
-   - **Nhấp đúp** trực tiếp vào `CinemaBookingSystem.exe` để mở cửa sổ dòng lệnh và sử dụng ngay.
+   - **Nhấp đúp** trực tiếp vào `cinema_booking_system.exe` để mở cửa sổ dòng lệnh và sử dụng ngay.
    - *(Khuyên dùng nếu tiếng Việt có dấu bị lỗi font trên CMD cũ)*: Mở **Windows Terminal** hoặc **PowerShell** ngay tại thư mục chứa tệp `.exe`, sau đó chạy:
      ```powershell
      chcp 65001
@@ -14,7 +14,7 @@
 3. **Chờ khởi tạo lần đầu:** Vì ứng dụng được đóng gói dạng 1 tệp độc lập (`--onefile`), lần mở có thể mất vài giây để giải nén. Ở **lần chạy đầu tiên**, chương trình sẽ tự động tạo tệp `config.json` và thư mục `data/` (gồm 6 tệp dữ liệu mẫu: `movies.json`, `rooms.json`, `showtimes.json`, `tickets.json`, `invoices.json`, `users.json`) ngay cạnh tệp `.exe`.
 4. **Lưu trữ & khôi phục dữ liệu:**
    - Mọi thao tác đặt vé, hủy vé, đổi suất chiếu, thêm phim hoặc đăng ký tài khoản đều được lưu bền vững vào thư mục `data/` cạnh tệp `.exe`. **Không xóa thư mục `data/`** nếu bạn muốn giữ lại dữ liệu đã thao tác.
-   - Muốn **đặt lại dữ liệu gốc ban đầu**, chỉ cần tắt chương trình, xóa thư mục `data/` (và `config.json` nếu đã chỉnh sửa) rồi mở lại `CinemaBookingSystem.exe`.
+   - Muốn **đặt lại dữ liệu gốc ban đầu**, chỉ cần tắt chương trình, xóa thư mục `data/` (và `config.json` nếu đã chỉnh sửa) rồi mở lại `cinema_booking_system.exe`.
 5. **Xử lý cảnh báo bảo mật Windows (nếu có):** Do tệp `.exe` không gắn chữ ký số thương mại, lần đầu chạy Windows SmartScreen có thể hiển thị hộp thoại *"Windows protected your PC"*. Chọn **More info** → **Run anyway** để tiếp tục chạy chương trình.
 
 
@@ -53,7 +53,7 @@ Hoặc
 ### 5.1. Kịch bản chi tiết
 
 * **Kịch bản 0 — Khởi chạy & đóng gói độc lập**
-  * **Thao tác:** Sao chép duy nhất tệp `.exe` đã đóng gói (ví dụ `CinemaBookingSystem.exe`) vào một thư mục trống rồi chạy; hoặc mở thư mục mã nguồn chạy `python main.py` để thao tác. *(Nếu Windows SmartScreen cảnh báo, chọn **More info → Run anyway**.)*
+  * **Thao tác:** Sao chép duy nhất tệp `.exe` đã đóng gói (ví dụ `cinema_booking_system.exe`) vào một thư mục trống rồi chạy; hoặc mở thư mục mã nguồn chạy `python main.py` để thao tác. *(Nếu Windows SmartScreen cảnh báo, chọn **More info → Run anyway**.)*
   * **Kết quả kỳ vọng:** Tự sinh `config.json` và thư mục `data/` gồm đủ 6 tệp JSON mẫu (`movies`, `rooms`, `showtimes`, `tickets`, `invoices`, `users`) ngay cạnh tệp `.exe`; menu hiển thị đúng tiếng Việt.
  
 * **Kịch bản 1 — Tra cứu phim & Đặt vé trực tuyến**
