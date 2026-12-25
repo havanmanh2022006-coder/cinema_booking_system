@@ -40,7 +40,7 @@ Chiều gọi lệnh chỉ đi **một hướng** từ trên xuống: `view → 
 ---
 
 ## 3. Cấu trúc thư mục
-'''
+```
 cinema_booking_system/
 ├── app/
 │   ├── __init__.py
@@ -99,8 +99,7 @@ cinema_booking_system/
 ├── .gitignore
 ├── cinema_booking_system.exe
 └── README.md                               # Hướng dẫn cài đặt và chạy chương trình
-'''
-
+```
 
 ## 4. Import
 
