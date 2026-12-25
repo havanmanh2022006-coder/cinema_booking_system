@@ -1,0 +1,42 @@
+{
+  "data_paths": {
+    "movies": "data/movies.json",
+    "rooms": "data/rooms.json",
+    "showtimes": "data/showtimes.json",
+    "tickets": "data/tickets.json",
+    "invoices": "data/invoices.json",
+    "users": "data/users.json"
+  },
+  "business_rules": {
+    "max_seats_per_order": 8,
+    "cleaning_buffer_minutes": 15,
+    "cancel_before_minutes": 60,
+    "checkin_before_minutes": 30,
+    "checkin_after_minutes": 30,
+    "seat_surcharges": {
+      "Thuong": 0,
+      "VIP": 20000,
+      "Couple": 50000
+    },
+    "room_surcharges": {
+      "2D": 0,
+      "3D": 30000,
+      "IMAX": 30000
+    },
+    "member_discounts": {
+      "Bac": 0.05,
+      "Vang": 0.1,
+      "KimCuong": 0.15
+    },
+    "membership_thresholds": {
+      "Vang": 300,
+      "KimCuong": 1000
+    },
+    "points_per_1000_vnd": 1,
+    "age_restricted_labels": [
+      "T13",
+      "T16",
+      "T18"
+    ]
+  }
+}
